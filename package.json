@@ -1,0 +1,19 @@
+{
+  "name": "ai-sdk-play",
+  "version": "0.1.0",
+  "description": "Playground for AI SDK example",
+  "type": "module",
+  "scripts": {
+    "start": "tsx app.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "*",
+    "@ai-sdk/devtools": "^0.0.6",
+    "ai": "*",
+    "zod": "*",
+    "dotenv": "*"
+  },
+  "devDependencies": {
+    "tsx": "*"
+  }
+}
